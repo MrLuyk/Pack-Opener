@@ -1,0 +1,15 @@
+/workspaces/Pack-Opener/bin/Debug/net10.0/Pack-Opener
+/workspaces/Pack-Opener/bin/Debug/net10.0/Pack-Opener.deps.json
+/workspaces/Pack-Opener/bin/Debug/net10.0/Pack-Opener.runtimeconfig.json
+/workspaces/Pack-Opener/bin/Debug/net10.0/Pack-Opener.dll
+/workspaces/Pack-Opener/bin/Debug/net10.0/Pack-Opener.pdb
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.AssemblyInfoInputs.cache
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.AssemblyInfo.cs
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.csproj.CoreCompileInputs.cache
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.sourcelink.json
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.dll
+/workspaces/Pack-Opener/obj/Debug/net10.0/refint/Pack-Opener.dll
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.pdb
+/workspaces/Pack-Opener/obj/Debug/net10.0/Pack-Opener.genruntimeconfig.cache
+/workspaces/Pack-Opener/obj/Debug/net10.0/ref/Pack-Opener.dll
